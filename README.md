@@ -1,10 +1,8 @@
-# Tesla Model X 六座互動 3D 圖鑑
+# Tesla 四車 3D 圖鑑（Model X / Model Y / Model 3 / Cybertruck）
 
-2024 年式、珍珠白、黑內裝、六座的 Tesla Model X 單檔互動展示。
+單一離線 HTML，可切換四款車型：具名分件、爆炸拆解、鷹翼門／車門／車窗／燈光／座艙操作、逐件 GLB 匯出。
 
-- 線上觀看：https://sulapon.github.io/tesla-model-x-six-seat-showcase/
-- 202 件具名零件、258,094 個三角面。
-- 支援手機觸控、鷹翼門、車內視角、拆解及單件 GLB 匯出。
-- 完全離線單檔，無外部 CDN。
+線上觀看：https://sulapon.github.io/tesla-model-x-six-seat-showcase/
 
-> 本作為依原廠尺寸與公開資料重建的展示模型，非 Tesla 官方或原廠 CAD。
+- `index.html`：四車合集
+- `model-x.html`：原本的 Model X 六座單車版
